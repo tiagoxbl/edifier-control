@@ -8,7 +8,7 @@ Feita para o **W820NB Plus V25**; deve servir a outros modelos com o mesmo canal
 - Equalizador: presets e bandas do ajuste personalizado
 - Bateria
 
-<img src="docs/menu.png" width="467" alt="Menu da extensão nos Ajustes rápidos: controle de ruído, LDAC e equalizador">
+<img src="docs/painel.png" width="467" alt="Menu da extensão nos Ajustes rápidos: controle de ruído, LDAC e equalizador">
 
 Aparece como um bloco nos Ajustes rápidos quando o fone conecta. O clique alterna entre
 desligado e o último modo de ruído; a seta abre os controles. O que o fone não responde não é mostrado.
