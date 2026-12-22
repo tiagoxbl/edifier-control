@@ -8,7 +8,11 @@ Feita para o **W820NB Plus V25**; deve servir a outros modelos com o mesmo canal
 - Equalizador: presets e bandas do ajuste personalizado
 - Bateria
 
-<img src="docs/painel.png" width="467" alt="Menu da extensão nos Ajustes rápidos: controle de ruído, LDAC e equalizador">
+<p align="center">
+  <img src="docs/fone.png" width="37%" align="middle" alt="Fone Edifier W820NB Plus V25">
+  &nbsp;&nbsp;
+  <img src="docs/painel.png" width="55%" align="middle" alt="Menu da extensão nos Ajustes rápidos: controle de ruído, LDAC e equalizador">
+</p>
 
 Aparece como um bloco nos Ajustes rápidos quando o fone conecta. O clique alterna entre
 desligado e o último modo de ruído; a seta abre os controles. O que o fone não responde não é mostrado.
@@ -67,3 +71,5 @@ Protocolo: [mEDIFIER](https://github.com/wh201906/mEDIFIER),
 [BudsLink](https://github.com/maniacx/BudsLink).
 
 Licença GPL-3.0. Projeto independente, sem vínculo com a Edifier.
+
+Foto do fone: divulgação da Edifier; não faz parte da licença GPL.
