@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.edifier-control" path="/org/gnome/shell/extensions/edifier-control/">
+    <key name="eq-names" type="as">
+      <default>[]</default>
+      <summary>Nomes dos presets de equalização, na ordem dos códigos do fone (vazio = automático)</summary>
+    </key>
+  </schema>
+</schemalist>

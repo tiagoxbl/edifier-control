@@ -1,0 +1,8 @@
+{
+  "uuid": "edifier-control@local",
+  "name": "Edifier Control",
+  "description": "Controla fones Edifier (W820NB Plus e família) pelos Ajustes rápidos: cancelamento de ruído, som ambiente, LDAC, equalizador e bateria.\n\nProjeto independente, sem vínculo com a Edifier.",
+  "shell-version": ["46", "47", "48", "49", "50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.edifier-control",
+  "version-name": "0.6"
+}

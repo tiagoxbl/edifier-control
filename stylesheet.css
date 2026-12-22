@@ -1,0 +1,23 @@
+.edifier-item { padding-top: 2px; padding-bottom: 2px; }
+.edifier-box { spacing: 6px; padding: 4px 0; }
+.edifier-title { font-weight: bold; font-size: 0.85em; }
+.edifier-note { font-size: 0.8em; }
+.edifier-settings { padding: 5px; min-height: 0; border-radius: 6px; }
+.edifier-grid { spacing: 3px; }
+.edifier-row { border-radius: 8px; background-color: rgba(128, 128, 128, 0.25); }
+.edifier-button {
+  background-color: transparent;
+  border-radius: 8px;
+  padding: 6px 4px;
+  min-height: 1.4em;
+  font-weight: normal;
+  font-size: 0.8em;
+}
+.edifier-button.edifier-icon-button { min-height: 2.8em; }
+.edifier-button:hover { background-color: rgba(128, 128, 128, 0.35); }
+.edifier-button:focus { background-color: rgba(128, 128, 128, 0.45); }
+.edifier-button:checked { background-color: rgba(128, 128, 128, 0.85); }
+.edifier-bands { spacing: 6px; }
+.edifier-slider { spacing: 8px; }
+.edifier-slider-start { min-width: 2.8em; font-size: 0.8em; }
+.edifier-slider-value { min-width: 2em; font-size: 0.8em; text-align: right; }
